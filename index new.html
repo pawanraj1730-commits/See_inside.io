@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pawan Roy — B.Tech AI & Data Science student and aspiring developer.">
+<title>Pawan Roy | Portfolio</title>
+<style>
+:root{--teal:#087f82;--teal2:#dff4f1;--ink:#173536;--paper:#f8fbfa;--muted:#587071}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial, sans-serif;line-height:1.6}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #e2eeee}
+.brand{font-weight:800;letter-spacing:2px;color:var(--teal)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:.93rem;font-weight:700}
+.hero{min-height:590px;padding:75px 7%;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:linear-gradient(125deg,#fff 0 58%,var(--teal2) 58% 100%)}
+.kicker{color:var(--teal);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.8rem}
+h1{font-family:Georgia,serif;font-size:clamp(3rem,8vw,6.4rem);line-height:.98;margin:16px 0;color:#173536}
+h1 span{color:var(--teal)}.lead{font-size:1.12rem;color:var(--muted);max-width:600px}
+.btn{display:inline-block;margin:12px 10px 0 0;padding:12px 21px;border-radius:4px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+.btn.alt{background:#fff;color:var(--teal);border:1px solid var(--teal)}
+.portrait{width:min(100%,350px);aspect-ratio:4/5;border:10px solid white;box-shadow:0 18px 45px #0b555522;background:linear-gradient(145deg,#b9e5df,#f7ffff);display:grid;place-items:center;margin:auto;color:var(--teal);text-align:center;padding:25px;font-family:Georgia,serif;font-size:1.4rem}
+section{padding:75px 7%}.section-title{font: bold clamp(2rem,4vw,3.2rem) Georgia,serif;margin:0 0 24px}.section-title span{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.tile{background:#fff;padding:25px;border:1px solid #e1eeee;border-radius:8px}.tile h3{margin-top:0;color:var(--teal)}
+.skills{display:flex;gap:12px;flex-wrap:wrap}.pill{background:var(--teal2);color:#08676a;padding:10px 16px;border-radius:30px;font-weight:700}
+.contact{background:var(--teal);color:#fff}.contact .section-title span{color:#c6f3ed}.contact a{color:white}
+footer{text-align:center;padding:25px;background:#123b3c;color:#e9ffff}
+.chat-wrap{max-width:760px;background:#fff;padding:24px;border-radius:10px;border:1px solid #dcebea}
+.chat-note{color:var(--muted);font-size:.93rem}.chat-log{height:240px;overflow:auto;background:#f3f9f8;padding:12px;border-radius:6px;margin:15px 0}
+.msg{padding:9px 12px;margin:7px 0;background:#fff;border-radius:8px;border:1px solid #e1eeee;overflow-wrap:anywhere}
+.chat-controls{display:grid;grid-template-columns:1fr auto;gap:10px}.chat-controls input,.chat-controls textarea{width:100%;padding:12px;border:1px solid #b9d3d1;border-radius:5px;font:inherit}
+#chatStatus{font-size:.85rem;color:var(--muted);margin-top:8px}
+@media(max-width:760px){header{align-items:flex-start;gap:12px;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:55px}.portrait{max-width:280px}.chat-controls{grid-template-columns:1fr}nav{gap:13px}}
+</style>
+</head>
+<body>
+<header><div class="brand">PAWAN ROY</div><nav><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#chat">CHAT</a><a href="#contact">CONTACT</a></nav></header>
+<main>
+<section class="hero">
+ <div><div class="kicker">B.Tech · Artificial Intelligence & Data Science</div><h1>PORT<br><span>FOLIO.</span></h1>
+ <p class="lead">Hello, I'm <b>Pawan Roy</b> — a first-year AI & Data Science student learning to build useful things with code. Break your limit with your limitless potential.</p>
+ <a class="btn" href="#projects">Explore my work</a><a class="btn alt" href="https://www.instagram.com/itzs_.pawan/" target="_blank" rel="noopener">Instagram</a></div>
+ <div class="portrait"><div><b>YOUR PHOTO</b><br><small>Replace this panel with your original photo<br>(see README)</small></div></div>
+</section>
+<section id="about"><div class="kicker">A little introduction</div><h2 class="section-title">About <span>me</span></h2><p>I'm a B.Tech student in Artificial Intelligence & Data Science. I enjoy learning programming, solving problems, and exploring how technology can make a positive difference.</p></section>
+<section id="skills" style="background:#eaf6f4"><div class="kicker">What I'm learning</div><h2 class="section-title">My <span>skills</span></h2><div class="skills"><span class="pill">Python</span><span class="pill">C Programming</span><span class="pill">AI & Data Science</span><span class="pill">Problem Solving</span></div></section>
+<section id="projects"><div class="kicker">Selected work</div><h2 class="section-title">My <span>projects</span></h2><div class="grid"><article class="tile"><h3>Portfolio Website</h3><p>A personal website to introduce myself, share my skills and connect with visitors.</p></article><article class="tile"><h3>Python Practice</h3><p>Beginner Python exercises and small programs as I build my programming foundation.</p></article><article class="tile"><h3>Learning AI & DS</h3><p>Exploring the foundations of data, algorithms and artificial intelligence.</p></article></div></section>
+<section id="chat" style="background:#eaf6f4"><div class="kicker">Say hello</div><h2 class="section-title">Visitor <span>chat</span></h2><div class="chat-wrap"><b>Guest message demo</b><p class="chat-note">Visitors do not need an email login. This ZIP includes the chat interface, but live private messaging is not active until you connect a Firebase project. Do not publish this demo as a working private chat yet.</p><div id="chatLog" class="chat-log" aria-live="polite"><div class="chat-note">Chat preview. Connect Firebase to enable messages between visitors and the site owner.</div></div><div class="chat-controls"><input id="guestName" maxlength="30" placeholder="Your nickname (optional)"><button class="btn" type="button" onclick="demoMessage()">Preview message</button><textarea id="guestMessage" rows="2" maxlength="500" placeholder="Write a message…"></textarea><span></span></div><div id="chatStatus">Preview only — messages stay in this browser tab and are not sent to Pawan.</div></div></section>
+<section id="contact" class="contact"><div class="kicker" style="color:#c6f3ed">Let's connect</div><h2 class="section-title">Get in <span>touch</span></h2><p>For updates and messages, visit my Instagram profile.</p><a class="btn alt" href="https://www.instagram.com/itzs_.pawan/" target="_blank" rel="noopener">Open Instagram</a></section>
+</main>
+<footer>© <span id="year"></span> Pawan Roy · Built with curiosity and code.</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function demoMessage(){
+ const field=document.getElementById('guestMessage'),name=document.getElementById('guestName');
+ const value=field.value.trim(); if(!value){document.getElementById('chatStatus').textContent='Please type a preview message first.';return;}
+ const item=document.createElement('div');item.className='msg';
+ item.textContent=(name.value.trim()||'Guest')+': '+value;
+ document.getElementById('chatLog').appendChild(item);field.value='';
+ document.getElementById('chatStatus').textContent='Preview added locally only. It has not been sent or stored online.';
+}
+</script>
+</body></html>
